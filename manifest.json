@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Local Proxy",
+  "version": "1.0",
+  "permissions": [
+    "proxy", "storage"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "./popup/popup.html",
+    "default_icon": {
+      "16": "./icon/icon16.jpg",
+      "48": "./icon/icon48.jpg",
+      "128": "./icon/icon128.jpg"
+    }
+  },
+  "icons": {
+    "16": "./icon/icon16.jpg",
+    "48": "./icon/icon48.jpg",
+    "128": "./icon/icon128.jpg"
+  }
+}
