@@ -4,7 +4,7 @@ let isEnabled = true
 // 初始化
 document.addEventListener("DOMContentLoaded", async () => {
   proxyRules = loadData('hosts') || []
-  isEnabled = loadData('enable') || true
+  isEnabled = loadData('enable') || false
 
   updateUI()
   renderRules()
@@ -48,6 +48,7 @@ function updateUI() {
 // 切换代理状态
 function toggleProxy() {
   isEnabled = !isEnabled
+  saveData('enable', isEnabled)
 
   updateUI()
   setProxy()
